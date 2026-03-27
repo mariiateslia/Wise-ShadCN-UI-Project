@@ -60,72 +60,89 @@
    ========================================================================== */
 :root {
   --radius: 0.625rem;
-  --background: #ffffff;
-  --foreground: #252525;
-  --card: #ffffff;
-  --card-foreground: #252525;
-  --popover: #ffffff;
-  --popover-foreground: #252525;
-  --primary: #343434;
-  --primary-foreground: #fafafa;
-  --secondary: #f5f5f5;
-  --secondary-foreground: #343434;
-  --muted: #f5f5f5;
-  --muted-foreground: #737373;
-  --accent: #f5f5f5;
-  --accent-foreground: #343434;
+
+  /* Grey primitives */
+  --grey-100: #ffffff;
+  --grey-200: #ecede8;
+  --grey-300: #d7d8d2;
+  --grey-400: #5a5e58;
+  --grey-500: #2f322d;
+  --grey-600: #0b0c0a;
+  --grey-700: #0b0c0a;
+
+  /* Brand green primitives */
+  --green-100: #d6f9ce;
+  --green-500: #9ee770;
+  --green-700: #163300;
+
+  /* Theme tokens (light) mapped to primitives */
+  --background: var(--grey-100);
+  --foreground: var(--grey-600);
+  --card: var(--grey-100);
+  --card-foreground: var(--grey-600);
+  --popover: var(--grey-100);
+  --popover-foreground: var(--grey-600);
+  --primary: var(--green-500);
+  --primary-foreground: var(--green-700);
+  --secondary: var(--grey-200);
+  --secondary-foreground: var(--green-700);
+  --muted: var(--grey-200);
+  --muted-foreground: var(--grey-400);
+  --accent: var(--grey-200);
+  --accent-foreground: var(--grey-500);
   --destructive: #dc2626;
-  --border: #e5e5e5;
-  --input: #e5e5e5;
-  --ring: #a3a3a3;
+  --border: var(--grey-300);
+  --input: var(--grey-300);
+  --ring: var(--grey-400);
   --chart-1: #e07c2e;
   --chart-2: #2a9d8f;
   --chart-3: #3d5a80;
   --chart-4: #e9c46a;
   --chart-5: #e76f51;
-  --sidebar: #fafafa;
-  --sidebar-foreground: #252525;
-  --sidebar-primary: #343434;
-  --sidebar-primary-foreground: #fafafa;
-  --sidebar-accent: #f5f5f5;
-  --sidebar-accent-foreground: #343434;
-  --sidebar-border: #e5e5e5;
-  --sidebar-ring: #a3a3a3;
+  --sidebar: var(--grey-100);
+  --sidebar-foreground: var(--grey-600);
+  --sidebar-primary: var(--grey-500);
+  --sidebar-primary-foreground: var(--grey-100);
+  --sidebar-accent: var(--grey-200);
+  --sidebar-accent-foreground: var(--grey-500);
+  --sidebar-border: var(--grey-300);
+  --sidebar-ring: var(--grey-400);
 }
 
 /* DESIGNER: Dark mode — add class "dark" to <html> to enable; these vars override :root in dark mode */
 .dark {
-  --background: #252525;
-  --foreground: #fafafa;
-  --card: #343434;
-  --card-foreground: #fafafa;
-  --popover: #343434;
-  --popover-foreground: #fafafa;
-  --primary: #ebebeb;
-  --primary-foreground: #252525;
-  --secondary: #454545;
-  --secondary-foreground: #fafafa;
-  --muted: #454545;
-  --muted-foreground: #a3a3a3;
-  --accent: #454545;
-  --accent-foreground: #fafafa;
+  /* Theme tokens (dark) mapped to primitives */
+  --background: var(--grey-700);
+  --foreground: var(--grey-100);
+  --card: var(--grey-500);
+  --card-foreground: var(--grey-100);
+  --popover: var(--grey-500);
+  --popover-foreground: var(--grey-100);
+  --primary: var(--green-500);
+  --primary-foreground: var(--green-700);
+  --secondary: var(--green-700);
+  --secondary-foreground: var(--green-500);
+  --muted: var(--grey-500);
+  --muted-foreground: var(--grey-300);
+  --accent: var(--grey-500);
+  --accent-foreground: var(--grey-100);
   --destructive: #ef4444;
-  --border: rgba(255, 255, 255, 0.1);
-  --input: rgba(255, 255, 255, 0.15);
-  --ring: #737373;
+  --border: var(--grey-400);
+  --input: var(--grey-400);
+  --ring: var(--grey-400);
   --chart-1: #6366f1;
   --chart-2: #2dd4bf;
   --chart-3: #e9c46a;
   --chart-4: #a78bfa;
   --chart-5: #f87171;
-  --sidebar: #252525;
-  --sidebar-foreground: #fafafa;
-  --sidebar-primary: #6366f1;
-  --sidebar-primary-foreground: #fafafa;
-  --sidebar-accent: #454545;
-  --sidebar-accent-foreground: #fafafa;
-  --sidebar-border: rgba(255, 255, 255, 0.1);
-  --sidebar-ring: #737373;
+  --sidebar: var(--grey-700);
+  --sidebar-foreground: var(--grey-100);
+  --sidebar-primary: var(--grey-200);
+  --sidebar-primary-foreground: var(--grey-700);
+  --sidebar-accent: var(--grey-500);
+  --sidebar-accent-foreground: var(--grey-100);
+  --sidebar-border: var(--grey-400);
+  --sidebar-ring: var(--grey-400);
 }
 
 @layer base {
